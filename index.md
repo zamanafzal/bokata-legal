@@ -1,0 +1,7 @@
+# Bo Kata!
+
+A Lahori kite-fighting game.
+
+- [Privacy policy](privacy.html)
+- [Terms of use](terms.html)
+- [Deleting your data](delete.html)
