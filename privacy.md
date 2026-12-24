@@ -1,6 +1,6 @@
 # Bo Kata! privacy policy
 
-Last updated: 27 November 2026
+Last updated: 24 December 2026
 
 Bo Kata! is a kite-fighting game. This page says, in plain words, what the game keeps about you and why.
 
@@ -30,14 +30,28 @@ On our server (Supabase, in Frankfurt, Germany) we keep:
 - crash reports: when the game goes wrong, a short note of what went wrong, the app's version and the kind of phone
   system (iOS or Android). They carry your account ID and nothing else about you.
 
-On your phone the game keeps your progress and your options. Purchases go through the App Store or Google Play;
-we never see your payment details.
+On your phone the game keeps your progress, your options and the year you were born (see Ads); your phone's own backup
+may copy them, as it does for other apps. Purchases go through the App Store or Google Play; we never see your payment
+details.
 
 ## What we do not do
 
-No tracking across other apps or websites. No ads. No analytics companies. Your kite's name is shown only to
-friends in the rooms you play together, and is not stored on our server. We do not use your location: the region
-comes from your choice or your phone's settings, not from GPS. We do not sell or share your data with anyone.
+No analytics companies. Your kite's name is shown only to friends in the rooms you play together, and is not stored on
+our server. The game does not ask for your location: the region comes from your choice or your phone's settings, not
+from GPS.
+
+## Ads
+
+The game shows ads from Google AdMob to players aged 13 and over. To show them, limit how often you see one and stop
+fraud, Google may collect your IP address (which gives a rough location), your device's advertising ID, how you use
+the ads, and crash and performance data. Where the law asks for your consent, the game asks first, and you can change
+your choice in Options. See https://policies.google.com/technologies/partner-sites.
+
+The game asks the year you were born to decide whether to show ads. We never receive the answer. **Players under 13
+see no ads, and nothing about them is sent to Google's ad service.**
+
+Apart from ads, we do not share your data with anyone, and we never sell your account, email or progress. The game does
+not ask to track you across other apps on iPhone.
 
 ## Why
 
@@ -56,9 +70,9 @@ nickname, online progress, scores, group memberships and crash reports are delet
 
 ## Children
 
-The game needs nothing that identifies a person. The one thing that could is an email address, and it is optional:
-it is asked for only when a player chooses to save their progress, used only to send the codes, and deleted with the
-account. A child should ask a parent before adding one.
+A child under 13 sees no ads (see Ads), and the game itself needs nothing that identifies a person. The one thing it
+can ask for that would is an email address, and it is optional: it is asked for only when a player chooses to save their
+progress, used only to send the codes, and deleted with the account. A child should ask a parent before adding one.
 
 ## Questions
 
