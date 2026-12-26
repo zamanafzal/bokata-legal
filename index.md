@@ -7,3 +7,4 @@ A Lahori kite-fighting game.
 - [Deleting your data](delete.html)
 
 - [Chor Kaun? privacy policy](chorkaun-privacy.md)
+- [Solah Barah privacy policy](solahbarah-privacy.md)
