@@ -1,8 +1,8 @@
-# Sazan Games privacy policy
+# Tim Tim Tara privacy policy
 
 Last updated: 26 December 2026
 
-Sazan Games is a set of 28 small games for young children. **It collects nothing about you or your child.** It has no
+Tim Tim Tara is a set of 28 small games for young children. **It collects nothing about you or your child.** It has no
 accounts, no ads, no purchases, no tracking and no links to other apps or websites, and we run no server for it. Every game
 works without the internet.
 
