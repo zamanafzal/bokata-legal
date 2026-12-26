@@ -8,3 +8,4 @@ A Lahori kite-fighting game.
 
 - [Chor Kaun? privacy policy](chorkaun-privacy.md)
 - [Solah Barah privacy policy](solahbarah-privacy.md)
+- [Form Tasveer privacy policy](formtasveer-privacy.md)
